@@ -16,24 +16,25 @@ Let's [connect](#contact) and explore how my expertise can elevate your projects
 
 ## Experience
 
+**2025 Mar - present**
+:  **Software Developer**
+:  [Surgical Science](https://surgicalscience.com/){:target="_blank"}
+:  Surgical simulators and medical robots development
+
 **2023 Nov - present**
 :   **Freelance Developer**
 :   Sejego Konsult
 :   Robotics and software engineering consulting
 
-**2022 Jul – present**
+**2022 Jul – 2025 Mar**
 :   **Software Developer** 
 :   [Auve Tech](https://auve.tech/){:target="_blank"}
+:   Autonomous vehicles development
 
 **2020 Sep – 2022 Jun**
 :   **Software Developer** 
 :   Tallinn University of Technology
-:   Work for [PSG453](https://www.etis.ee/Portal/Projects/Display/72b66c74-e911-49c3-ac6a-6716f9e72ba5?lang=ENG){:target="_blank"} project
-
-**2021 Jan - 2021 Aug**
-:   **Web Development intern**
-:   IASIS NGO
-:   Erasmus+ Internship in Greece
+:   Digital Twin development for [PSG453](https://www.etis.ee/Portal/Projects/Display/72b66c74-e911-49c3-ac6a-6716f9e72ba5?lang=ENG){:target="_blank"} project
 
 **2020 Sep – 2021 Jan**
 :   **Robotics Engineer** 
