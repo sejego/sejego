@@ -1,0 +1,7 @@
+# Docker development overrides
+
+url: ""
+baseurl: ""
+
+# Optional: mark local development environment
+environment: local

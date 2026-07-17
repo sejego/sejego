@@ -46,6 +46,14 @@ Let's [connect](#contact) and explore how my expertise can elevate your projects
 :   IMECC OÜ
 :   Work for [L4MS](http://www.l4ms.eu/content/l4ms-project-home){:target="_blank"} H2020 project
 
+## Awards
+
+**2022 [National Estonian thesis contest](https://etag.ee/en/activities/contests/the-national-student-research-competition/){:target="_blank"} in Engineering and Technology laureate**
+
+**2022 [Student Project Competition](https://taltech.ee/en/itinnovationfestival){:target="_blank"} in Hardware and Systems category winner**
+
+**2021 [Comodule](https://comodule.com/){:target="_blank"} Sander Paas Scholarship winner**
+
 ## Tools
 
 <span class="label">C</span>
@@ -79,13 +87,6 @@ Let's [connect](#contact) and explore how my expertise can elevate your projects
 :   **Robotics Technician specialty**
 :       Tallinna Tööstushariduskeskus
 
-## Awards
-
-**2022 [National Estonian thesis contest](https://etag.ee/en/activities/contests/the-national-student-research-competition/){:target="_blank"} in Engineering and Technology laureate**
-
-**2022 [Student Project Competition](https://taltech.ee/en/itinnovationfestival){:target="_blank"} in Hardware and Systems category winner**
-
-**2021 [Comodule](https://comodule.com/){:target="_blank"} Sander Paas Scholarship winner**
 
 ## Contact
 

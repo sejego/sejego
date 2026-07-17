@@ -29,4 +29,4 @@ COPY . .
 EXPOSE 4000
 
 # Default command to serve Jekyll
-CMD ["bundle", "exec", "jekyll", "serve", "--host", "0.0.0.0", "--watch", "--livereload"]
+CMD ["bundle", "exec", "jekyll", "serve", "--verbose", "--host", "0.0.0.0", "--port", "4000", "--config", "_config.yml,_config_docker.yml"]
