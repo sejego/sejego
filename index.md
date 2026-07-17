@@ -9,10 +9,9 @@ published: true
 ---
 # Hey!
 
-I am a professional software engineer and MSc in Computer and Systems Engineering.
-As a consultant and developer, I am committed to translating my years of experience into scalable solutions for your unique challenges. Whether you are seeking to enhance your robots with advanced AI, streamline back-end processes or create a complex system, I am here to assist you with my knowledge.
+I am a software engineer focused on robotics, autonomous systems, digital twins, and backend systems. My work spans C++, Python, ROS/ROS2, embedded development, and industrial software integration, with an emphasis on building reliable systems for real-world applications.
 
-Let's [connect](#contact) and explore how my expertise can elevate your projects to new heights!
+Let's [connect](#contact) and explore how my experience can support your next project.
 
 ## Experience
 
@@ -48,11 +47,15 @@ Let's [connect](#contact) and explore how my expertise can elevate your projects
 
 ## Awards
 
-**2022 [National Estonian thesis contest](https://etag.ee/en/activities/contests/the-national-student-research-competition/){:target="_blank"} in Engineering and Technology laureate**
+**2022 — [National Thesis Contest in Engineering and Technology laureate](https://etag.ee/en/activities/contests/the-national-student-research-competition/){:target="_blank"}**  
+*Annual national thesis competition among all university students of Estonia*
 
-**2022 [Student Project Competition](https://taltech.ee/en/itinnovationfestival){:target="_blank"} in Hardware and Systems category winner**
+**2022 — [Student Project Competition in Hardware and Systems winner](https://taltech.ee/en/itinnovationfestival){:target="_blank"}**  
+*Recognized for a systems-focused engineering project and scientific publications*
 
-**2021 [Comodule](https://comodule.com/){:target="_blank"} Sander Paas Scholarship winner**
+**2021 — [Comodule Sander Paas Scholarship recipient](https://comodule.com/){:target="_blank"}**  
+*Scholarship recognizing promising engineering work of aspiring students*
+
 
 ## Tools
 
