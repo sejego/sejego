@@ -12,11 +12,22 @@ Prioritize preserving the current design and making focused changes. Improve the
 - `_layouts/` and `_includes/` hold shared HTML and Liquid templates. `assets/css/main.scss` imports the Sass partials in `assets/css/_sass/`; edit the relevant partial for styling changes.
 - `assets/images/` holds page and project images. `_site/` is generated output and is ignored by Git.
 
+## Project page structure
+
+Use `_projects/2_l4ms.md` as the model for new or substantially revised professional project pages. Start with `layout: project` and the portfolio `image`, `title`, and `description` in front matter. Then use these sections in order, including only details the owner has supplied or confirmed:
+
+1. `## Product` — explain the product or project, its purpose, and the specific part the author worked on. Place a relevant, credited image here when available.
+2. `## My role` — state the author's role and organization.
+3. `## What I worked on` — describe the author's concrete contributions in the first person.
+4. `## Tools and technologies` — list the tools, platforms, and hardware used.
+5. `## Outcome` — describe the result, link to the deliverable or evidence, and place relevant demonstration videos here.
+
 ## Editing conventions
 
 - Check `git status` before editing. Preserve unrelated work already present in the working tree.
 - Keep page URLs and existing front matter stable unless a task calls for changing them. Project filenames determine their collection permalinks and the order currently shown by the portfolio loop.
 - Keep portfolio tiles and their destination pages consistent: title, description, image, and project URL should match the project content. Use site-relative paths for local images and Liquid's `relative_url` where appropriate.
+- For an image with text beneath it, follow `_projects/2_l4ms.md`: use Markdown image syntax with descriptive alt text and a short image title; wrap the image and caption in Kramdown's `{:refdef: style="text-align: center;"}` and `{: refdef}` lines; put `<br>` after the image and a concise caption with a linked `Image source:` credit inside `<small>` below it.
 - Follow the existing simple, responsive design. Review changes at narrow and wide widths, in light and dark color schemes, and with reduced motion where animation is involved.
 - Use a concise, professional voice. Write specific copy in the first person for experience and project details. Do not invent employers, dates, metrics, publication details, or outcomes. Check that external links still lead to the intended source when editing them.
 - Avoid editing generated files in `_site/`, vendored assets, or unrelated content to make a focused change.
