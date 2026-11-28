@@ -10,7 +10,7 @@ published: true
 
 I develop production software for robotics, autonomous vehicles, and medical simulation systems. My technical work spans C++, Python, and ROS/ROS 2, with experience in building reliable systems for production environments.
 
-[Contact me](#contact) for your next project or download my resume [here](/path).
+[Contact me](#contact) for your next project.
 
 ## Experience
 
@@ -28,7 +28,7 @@ I develop production software for robotics, autonomous vehicles, and medical sim
 
 **Sep 2020 – Jun 2022**
 : **Software Developer · Tallinn University of Technology**
-: Developed digital-twin middleware for a propulsion-drive system, contributing to four peer-reviewed publications on engineering and predictive maintenance. Work for [PSG453](https://www.etis.ee/Portal/Projects/Display/72b66c74-e911-49c3-ac6a-6716f9e72ba5?lang=ENG) project.
+: Developed digital-twin middleware for a propulsion-drive system, contributing to five peer-reviewed publications on engineering and predictive maintenance. Work for [PSG453](https://www.etis.ee/Portal/Projects/Display/72b66c74-e911-49c3-ac6a-6716f9e72ba5?lang=ENG) project.
 
 **Sep 2020 – Jan 2021**
 : **Robotics Engineer · Tallinn University of Technology**

@@ -177,6 +177,10 @@ blockquote {
   border-radius: 10px;
 }
 
+.video + .video {
+  margin-top: 1.5em;
+}
+
 /* Horizontal Divider */
 .divider {
   margin: 1em;

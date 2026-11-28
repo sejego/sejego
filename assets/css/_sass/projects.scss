@@ -6,122 +6,116 @@
 }
 
 .gallery {
-  display: flex;
-  flex-wrap: wrap;
-  /* Compensate for excess margin on outer gallery flex items */
-  margin: -1rem -1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
 }
 
 .projectTile {
-  /* Minimum width of 200px and grow to fit available space */
-  flex: 1 0 200px;
   border-radius: 15px;
   background: $projectbox;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
   @media (prefers-color-scheme: dark) {
     background: $projectbox-dark;
   }
-  height: 200px;
+  min-height: 260px;
   width: 100%;
   overflow: hidden;
-  display: table;
+  transform-origin: center;
+  transition: transform 220ms ease-in-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .projectTile:hover {
+    transform: scale(0.9);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projectTile {
+    transition: none;
+  }
+
+  .projectTile:hover {
+    transform: none;
+  }
 }
 
 .projectTile a {
-  display: table-cell;
-  vertical-align: middle;
+  min-height: 260px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
   cursor: pointer;
+  text-decoration: none;
 }
 
-.projectTile a span {
+.projectTile__content {
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
-  color: $text-color ;
-  @media (prefers-color-scheme: dark) {
-    color: $text-color-dark;
-  }
-}
-
-.projectTile a span h2 {
-  font-size: 1.5rem;
-  padding: 1rem;
-}
-
-.projectTile:hover a span h2 {
-  display: none;
-}
-
-.projectTile a span p {
-  display: none;
-}
-
-.projectTile:hover a span p {
-  font-size: 1.2rem;
-  display: flex;
-  padding: 1rem;
+  font-family: $base-font-family;
   color: $text-color;
+  @media (prefers-color-scheme: dark) {
+    color: $labels-txt-dark;
+  }
+}
+
+.projectTile--with-image .projectTile__content {
+  width: min(100%, 620px);
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  background: rgba($body-bg, 0.62);
+  color: $text-color;
+  box-shadow: 0 0 0 1px rgba($brand-color, 0.2);
 
   @media (prefers-color-scheme: dark) {
-    color: $text-color-dark;
+    background: rgba($body-bg-dark, 0.60);
+    color: $labels-txt-dark;
+    box-shadow: 0 0 0 1px rgba($labels-txt-dark, 0.15);
   }
+}
+
+.projectTile__content h2 {
+  font-family: $base-font-family;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.projectTile__content p {
+  font-size: 1.2rem;
+  margin: 0.75rem 0 0;
 }
 
 @include media-query($on-phone) {
   @media screen and (max-width: $on-phone){
 
     .projectTile {
-      height: 80px;
+      min-height: 180px;
     }
 
-    .projectTile a span h2 {
+    .projectTile a {
+      min-height: 180px;
+      padding: 1rem;
+    }
+
+    .projectTile__content h2 {
       font-size: 1.2rem;
     }
 
-    .projectTile:hover a span p {
-      display: none;
+    .projectTile__content p {
+      font-size: 1rem;
     }
 
-    .projectTile:hover a span h2 {
-      display: flex;
+    .projectTile--with-image .projectTile__content {
+      padding: 1rem;
     }
-
-
-  }
-}
-
-@include media-query($on-palm) {
-  @media screen and (max-width: $on-palm){
-
-    .projectTile {
-      height: 100px;
-    }
-
-    .projectTile a span h2 {
-      font-size: 1.3rem;
-    }
-
-    .projectTile:hover a span p {
-      display: none;
-    }
-
-    .projectTile:hover a span h2 {
-      display: flex;
-    }
-
-  }
-}
-
-
-@supports (display: grid) {
-  .gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    grid-gap: 2rem;
-  }
-
-  .gallery,
-  .gallery-item {
-    margin: 0;
   }
 }
 
