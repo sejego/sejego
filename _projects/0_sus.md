@@ -22,8 +22,6 @@ My work spans a wide range of assignments, from integrating new surgical assignm
 
 I integrate ophthalmic surgical instruments into a custom C++ and Python simulation engine. When doing that, I often have to implement instrument–tissue interactions and surgical effects for new training exercises. This work requires a detailed understanding of the medical procedures and communication with eye surgeons to define the requirements. Based on requirements and feedback from surgeons, I polish the interactions and improve the realism of the assignments to match the real-life conditions of the surgical procedure.
 
-I was also responsible for migrating the CI/CD infrastructure from an on-premises Buildbot setup to Jenkins hosted on AWS. I reviewed existing pipelines, refactored and optimized them based on our current needs, and provided a new design for the CI/CD infrastructure. I managed the transition and ensured a timely migration.
-
 I also worked on adjusting the simulation for the Meta Quest 3 headset to provide a means for remote development of the simulation. The headset allows the wearer to stream the simulation to it and interact with it through VR controllers, technically allowing the simulation to be carried out with a VR headset.
 
 ## Tools and technologies
