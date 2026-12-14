@@ -8,7 +8,7 @@ profile:
 published: true
 ---
 
-I develop production software for robotics, autonomous vehicles, and medical simulation systems. My technical work spans C++, Python, and ROS/ROS 2, with experience in building reliable systems for production environments.
+I am a software engineer based in Sweden who develops software for robots, autonomous vehicles, and medical simulation systems. My technical work spans C++, Python, and ROS/ROS 2, with experience in building reliable systems and products that operate alongside humans.
 
 [Contact me](#contact) for your next project.
 
@@ -37,20 +37,6 @@ I develop production software for robotics, autonomous vehicles, and medical sim
 **Jun 2018 – Jun 2019**
 : **Development Engineer · IMECC OÜ**
 : Contributed to an industrial IoT platform for logistics management and created a sensor-management system as a reusable component for L4MS project. Work for [L4MS](http://www.l4ms.eu/content/l4ms-project-home){:target="_blank"} EU-funded project.
-
-## Skills
-
-<span class="label">C++</span>
-<span class="label">Python</span>
-<span class="label">C</span>
-<span class="label">Bash</span>
-<span class="label">Linux</span>
-<span class="label">Windows</span>
-<span class="label">ROS</span>
-<span class="label">ROS 2</span>
-<span class="label">OpenCV</span>
-<span class="label">Docker</span>
-<span class="label">CI/CD</span>
 
 ## Awards
 
