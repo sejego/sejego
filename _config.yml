@@ -55,6 +55,7 @@ include:
   - _pages
 
 exclude:
+  - AGENTS.md
   - README.md
   - LICENSE.md
 

@@ -17,12 +17,13 @@
     float: right;
 }
 
-// adjust tile sizes on smaller screens
+// hide profile image on small screens
 @include media-query($on-phone) {
   @media screen and (max-width: $on-phone){
 
     .profile {
-      width: 40%;
+      width: 50%;
+      //  display: none;
     }
 
   }
